@@ -31,7 +31,7 @@ const TRACKS = {
       'Other Skills': 'AI Prompt Engineering, Analytical Problem Solving, Project Management, Data Analysis',
     },
     projects: [
-      { name: 'Personal Portfolio Website', when: 'Summer 2026', desc: 'Developed and shipped a production full-stack web application — a software and photography portfolio — using React.js, EmailJS, Cloudflare, and Firebase. Owned the project solo end-to-end — native CSS, deployment pipelines, and full account creation/modification, contact-via-email, and image submission functionality. Stack: JavaScript, CSS, HTML, SQL.' },
+      { name: 'Personal Portfolio Website', when: 'Summer 2026', desc: 'Developed and shipped a production full-stack web application — a software and photography portfolio — using React.js, EmailJS, Cloudflare, and Firebase. Owned the project solo end-to-end — native CSS, production deployment pipelines, and full account creation/modification, contact-via-email, and image submission functionality. Stack: JavaScript, CSS, HTML, SQL.' },
       { name: 'Gameday Stats', when: 'In Progress', desc: 'Owning a database-backed reporting tool end-to-end, from requirements through schema design and query logic, that lets users selectively pull statistics for individual games, players, and teams. Implementing, testing, and maintaining SQL-driven backend query logic in Python to eliminate manual data-gathering for end users. Stack: Python, SQL.' },
       { name: 'Photo Sorter', when: 'Winter 2025-26', desc: 'Built an automated image-processing pipeline for camera files at the systems/file-system level — scanning an input folder, parsing and rewriting MacOS "locked" metadata, duplicating matching files, and moving copies into a target folder.' },
     ],
@@ -101,7 +101,7 @@ const TRACKS = {
       'Other Skills': 'Sports Analytics & Data Visualization, Statistical Analysis, Data Analysis, AI Prompt Engineering',
     },
     projects: [
-      { name: 'Gameday Stats', when: 'In Progress', desc: 'Designing a database-oriented sports statistics tool for coaches, players, and teams to selectively collect, clean, and analyze accurate, validated statistics via SQL-driven data pipelines. Owned end-to-end with Python and SQL to remove the need for manual sports data gathering.' },
+      { name: 'Gameday Stats', when: 'In Progress', desc: 'Designing a database-oriented sports statistics tool for coaches, players, and teams to selectively collect, clean, explore, and analyze accurate, validated statistics via SQL-driven data pipelines. Owned end-to-end with Python and SQL to remove the need for manual sports data gathering.' },
       { name: 'Personal Portfolio Website', when: 'Summer 2026', desc: 'Developed a full-stack site using React.js, EmailJS, Cloudflare, and Firebase, with a SQL-backed account system. JavaScript, CSS, HTML, SQL.' },
       { name: 'Photo Sorter', when: 'Winter 2025-26', desc: 'Developed a file-processing script that scans an input folder, parses MacOS "locked" metadata, creates copies, strips metadata, and organizes output.' },
     ],
