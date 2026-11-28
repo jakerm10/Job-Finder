@@ -10,7 +10,7 @@ jake.moore-2@colorado.edu | 720-629-2123 | https://www.linkedin.com/in/jakermoor
 
 ## Projects
 **Gameday Stats** — In Progress
-- Designing a database-oriented sports statistics tool for coaches, players, and teams to selectively collect, clean, explore, and analyze accurate, validated statistics via SQL-driven data pipelines
+- Designing a database-oriented sports data engineering tool for coaches, players, and teams to selectively collect, clean, explore, analyze, and visualize accurate, validated statistics via SQL-driven data pipelines
 - Owned end-to-end with Python and SQL to remove the need for manual sports data gathering
 
 **Personal Portfolio Website** — Summer 2026
@@ -66,3 +66,4 @@ Sports analytics and data visualization, personal health and fitness (CU Club Tr
 - 2026-11-07: Adjusted for Bound Engineering Intern (Summer 2027) posting (Tier C, fit 5, ⭐ ideal fit — a sports-tech startup, not a team or media org). Reworded "Built end-to-end" to "Owned end-to-end" on the Gameday Stats build line to mirror Bound's small-team, high-ownership internship structure (regular 1:1s with a supervisor and buddy) — same project, same work, just framed around ownership the way Bound's posting emphasizes it.
 - 2026-11-14: Adjusted for Northway Sports Data Science Intern posting (Tier C, fit 5, ⭐ ideal fit — a small sports-data company doing "collecting, cleaning, and analyzing" sports data). Reworded the Gameday Stats bullet's "find, pull" to "collect" to mirror Northway's exact data-pipeline-stage language — same underlying project and techniques, no new claims.
 - 2026-11-21: Adjusted for CAA ICON Sports Data Analytics Intern posting (Tier B, fit 5, ⭐ ideal fit, Denver CO) — added "explore" to the Gameday Stats data-pipeline-stage list, mirroring CAA ICON's "gathering and cleaning data...plus exploratory analysis to spot trends" framing for its sports-analytics role. Same underlying project, no new claims.
+- 2026-11-28: Adjusted for this week's sports-tech pair (Kroenke Sports & Entertainment Intern, Business Intelligence — Tier B, fit 5, ⭐ ideal fit, Denver CO — and Disney Entertainment & ESPN Data Engineering Intern, Summer 2027 — Tier A, fit 5, ⭐ ideal fit; given an exceptional one-for-one match to this track's defining example, light tailoring effort spent despite Tier A). Added "visualize" to the Gameday Stats data-pipeline-stage list to mirror Kroenke's explicit SQL/Tableau call-out, and reworded "sports statistics tool" to "sports data engineering tool" to mirror ESPN's exact job-title language — same underlying project, no new claims.
