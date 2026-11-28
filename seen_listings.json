@@ -523,7 +523,8 @@
     ],
     "expired": true,
     "ideal_fit": false,
-    "delisted": false
+    "delisted": false,
+    "last_verified": "2026-09-01"
   },
   {
     "listing_id": "green-bay-packers-football-analytics-engineering-intern",
@@ -2474,7 +2475,7 @@
       "The stated variety across backend, UI, mobile, and embedded software means I could angle specifically toward their camera/vision team.",
       "It's a public company with real engineering rigor, a nice contrast to the startup-heavy part of my list."
     ],
-    "expired": false,
+    "expired": true,
     "delisted": false,
     "last_verified": "2026-11-14",
     "ideal_fit": true
