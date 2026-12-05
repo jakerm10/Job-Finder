@@ -16,7 +16,7 @@
     ],
     "expired": false,
     "ideal_fit": false,
-    "last_verified": "2026-11-14",
+    "last_verified": "2026-12-05",
     "delisted": false
   },
   {
@@ -36,7 +36,7 @@
     ],
     "expired": false,
     "ideal_fit": false,
-    "last_verified": "2026-11-14",
+    "last_verified": "2026-12-05",
     "delisted": false
   },
   {
@@ -56,7 +56,7 @@
     ],
     "expired": false,
     "ideal_fit": false,
-    "last_verified": "2026-11-14",
+    "last_verified": "2026-12-05",
     "delisted": false
   },
   {
@@ -76,7 +76,7 @@
     ],
     "expired": false,
     "ideal_fit": false,
-    "last_verified": "2026-11-14",
+    "last_verified": "2026-12-05",
     "delisted": false
   },
   {
@@ -96,7 +96,7 @@
     ],
     "expired": false,
     "ideal_fit": false,
-    "last_verified": "2026-11-14",
+    "last_verified": "2026-12-05",
     "delisted": false
   },
   {
@@ -136,7 +136,7 @@
     ],
     "expired": false,
     "ideal_fit": false,
-    "last_verified": "2026-11-14",
+    "last_verified": "2026-12-05",
     "delisted": false
   },
   {
@@ -176,7 +176,7 @@
     ],
     "expired": false,
     "ideal_fit": true,
-    "last_verified": "2026-11-14",
+    "last_verified": "2026-12-05",
     "delisted": false
   },
   {
@@ -216,7 +216,7 @@
     ],
     "expired": false,
     "ideal_fit": false,
-    "last_verified": "2026-11-14",
+    "last_verified": "2026-12-05",
     "delisted": false
   },
   {
@@ -236,7 +236,7 @@
     ],
     "expired": false,
     "ideal_fit": false,
-    "last_verified": "2026-11-14",
+    "last_verified": "2026-12-05",
     "delisted": false
   },
   {
@@ -256,7 +256,7 @@
     ],
     "expired": false,
     "ideal_fit": false,
-    "last_verified": "2026-11-14",
+    "last_verified": "2026-12-05",
     "delisted": false
   },
   {
@@ -276,7 +276,7 @@
     ],
     "expired": false,
     "ideal_fit": false,
-    "last_verified": "2026-11-14",
+    "last_verified": "2026-12-05",
     "delisted": false
   },
   {
@@ -296,7 +296,7 @@
     ],
     "expired": false,
     "ideal_fit": false,
-    "last_verified": "2026-11-14",
+    "last_verified": "2026-12-05",
     "delisted": false
   },
   {
@@ -316,7 +316,7 @@
     ],
     "expired": false,
     "ideal_fit": false,
-    "last_verified": "2026-11-14",
+    "last_verified": "2026-12-05",
     "delisted": false
   },
   {
@@ -336,7 +336,7 @@
     ],
     "expired": false,
     "ideal_fit": true,
-    "last_verified": "2026-11-14",
+    "last_verified": "2026-12-05",
     "delisted": false
   },
   {
@@ -356,7 +356,7 @@
     ],
     "expired": false,
     "ideal_fit": false,
-    "last_verified": "2026-11-14",
+    "last_verified": "2026-12-05",
     "delisted": false
   },
   {
@@ -3828,7 +3828,7 @@
       "A 9-week CLDP Summer Analyst track that feeds into a 2-year rotational leadership program \u2014 structurally exactly the leadership pipeline my Engineering Leadership Certificate is built for.",
       "Rotational exposure to product, program/project management, and strategy would broaden my leadership experience beyond the youth-conference and Scout-troop leadership I've already done."
     ],
-    "expired": false,
+    "expired": true,
     "ideal_fit": false,
     "delisted": false,
     "last_verified": "2026-11-14"
@@ -4447,6 +4447,82 @@
       "Colorado Springs keeps this within easy reach of CU Boulder."
     ],
     "first_seen": "2026-11-28",
+    "expired": false,
+    "delisted": false
+  },
+  {
+    "listing_id": "ricoh-usa-sw-engineer-intern-boulder-summer-2027",
+    "company": "Ricoh USA",
+    "role": "SW Engineer Intern (Summer 2027)",
+    "url": "https://www.builtincolorado.com/job/sw-engineer-intern/11821748",
+    "location": "Boulder, CO",
+    "track": "development",
+    "tier": "B",
+    "fit_score": 4,
+    "deadline": "TBD",
+    "first_seen": "2026-12-05",
+    "why_interested": [
+      "It's a Boulder-based role, right in my backyard at CU Boulder",
+      "Ricoh's Digital Services Center does real software engineering and development work I can point to on my resume",
+      "The internship ends with presenting results to executive leadership, which is good practice for communicating technical work"
+    ],
+    "expired": false,
+    "delisted": false
+  },
+  {
+    "listing_id": "caterpillar-2027-corporate-intern-engineering",
+    "company": "Caterpillar",
+    "role": "2027 Corporate Intern - Engineering",
+    "url": "https://www.dice.com/job-detail/884cf702-7a3b-4919-9005-f234130a4895",
+    "location": "Multiple US locations (Mossville, IL / Decatur, IL / Brooklyn Park, MN / Green Valley, AZ)",
+    "track": "development",
+    "tier": "A",
+    "fit_score": 3,
+    "deadline": "TBD",
+    "first_seen": "2026-12-05",
+    "why_interested": [
+      "Mega-brand engineering internship with a structured, well-established corporate intern program",
+      "Exposure to large-scale industrial engineering systems beyond what a small startup could offer",
+      "Listed mainly as a long-shot option; low tailoring priority given the brand size and generic engineering scope"
+    ],
+    "expired": false,
+    "delisted": false
+  },
+  {
+    "listing_id": "scout-space-computer-vision-engineering-intern-summer-2027",
+    "company": "Scout Space Inc.",
+    "role": "Computer Vision (AI/ML) Engineering Intern (Summer 2027)",
+    "url": "https://ieor.berkeley.edu/?p=25416",
+    "location": "Reston, VA",
+    "track": "development",
+    "tier": "C",
+    "fit_score": 3,
+    "deadline": "TBD",
+    "first_seen": "2026-12-05",
+    "why_interested": [
+      "Small space-tech startup doing hands-on computer vision work, testing and validating real CV models",
+      "Good fit for someone who enjoys both software development and data-heavy, model-driven work",
+      "High-odds small-company target with direct, practical engineering responsibilities"
+    ],
+    "expired": false,
+    "delisted": false
+  },
+  {
+    "listing_id": "draftkings-data-engineer-intern-boston-summer-2027",
+    "company": "DraftKings",
+    "role": "Data Engineer Intern (Summer 2027)",
+    "url": "https://www.dice.com/job-detail/01991db1-dd5c-4ac0-967e-68e7209cb6d2",
+    "location": "Boston, MA",
+    "track": "sports-tech",
+    "tier": "B",
+    "fit_score": 5,
+    "deadline": "Rolling",
+    "first_seen": "2026-12-05",
+    "why_interested": [
+      "DraftKings sits right at the intersection of sports and data, which is exactly the sports-tech niche I'm aiming for",
+      "The role is centered on SQL, data pipelines, and improving data models, a direct match to Gameday Stats and my database coursework",
+      "10-week in-person summer program gives real exposure to how a sports-data company operates at scale"
+    ],
     "expired": false,
     "delisted": false
   }
